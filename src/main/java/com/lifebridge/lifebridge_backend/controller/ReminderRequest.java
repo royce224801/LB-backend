@@ -1,4 +1,4 @@
-package com.lifebridge.lifebridgebackend.controller; // Ensure your package name is correct
+package com.lifebridge.lifebridge_backend.controller; // Ensure your package name is correct
 
 import java.time.LocalTime;
 
